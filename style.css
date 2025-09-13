@@ -1,0 +1,61 @@
+*{margin: 0;padding: 0;box-sizing: border-box;}
+
+.gradient-bg {
+	background: linear-gradient(-45deg, #72cfff, #feffff, #3d9fdb, #086758);
+	background-size: 400% 400%;
+	animation: gradient 15s ease infinite;
+	height: 100%;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    color: #333;
+}
+h1 {
+    letter-spacing: 0.2rem;
+    font-size: 3rem;
+}
+hr{ border: dotted black 12px;
+    border-bottom: none;
+    width: 20%;
+    margin: 50px auto;}
+.pro {
+    text-decoration: underline;
+}
+
+
+div.container p {
+  font-family: "Workbench", sans-serif;
+  font-optical-sizing: auto;
+  font-size: 1.5rem;
+  color: grey;
+  letter-spacing: 0.1rem;
+  font-weight: 700;
+  font-style: normal;
+  font-variation-settings:
+    "BLED" 20,
+    "SCAN" 5;
+}
+.skills-show {color: #72cfff;font-size: 3rem;
+}
+.design-bg{background-color: rgba(86,163,201,255);}
+.hoarder-bg{background-color: rgba(66,173,237,255);}
+.bg-image{background-image: url('./media/img/light\ blue\ pixel\ art.png');background-size:cover;background-repeat: no-repeat;}
+.selfie-pic{height: 150px;border-radius:50%;}
+.web-dev-pic{height: 15rem; border-radius: 20%;}
+.take100{width:100%;margin:0;padding: 0;}
+  
+
+@keyframes gradient {
+	0% {
+		background-position: 0% 50%;
+	}
+	50% {
+		background-position: 100% 50%;
+	}
+	100% {
+		background-position: 0% 50%;
+	}}
+
+    @media (min-width: 800px){.bg-image{background-position:25%}}
